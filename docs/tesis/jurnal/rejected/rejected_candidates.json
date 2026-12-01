@@ -1,0 +1,723 @@
+[
+  {
+    "tag": "A1_school_mis",
+    "title": "Strategic Information System Planning: Information Systems Required in Vocational School Models",
+    "doi": "10.2991/icemal-16.2016.16",
+    "year": 2016,
+    "reason": "Published before 2018 (2016)"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Chapter-71 Information System: Management Information and Evaluation System",
+    "doi": "10.5005/jp/books/11817_71",
+    "year": 2013,
+    "reason": "Published before 2018 (2013)"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Management System Design for a Learner Centered School",
+    "doi": "10.1177/0263211x000284002",
+    "year": 2000,
+    "reason": "Published before 2018 (2000)"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Improving school administration through information technology? How digitalisation changes the bureaucratic features of public school administration",
+    "doi": "10.1177/1741143217732793",
+    "year": 2017,
+    "reason": "Published before 2018 (2017)"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Un Portal de Información Médica a través de un sistema de gestión de contenidos Web A Web Portal for Medical Information through a Web Content Management System",
+    "doi": "",
+    "year": 2011,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "MANAGERIAL REVIEW OF ACTIVITIES AS ENTERPRISE EFFECTIVE DEVELOPMENT BASIS",
+    "doi": "",
+    "year": 2016,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Lithuanian integral library information system: history and perspectives of further development",
+    "doi": "10.15388/knygotyra.2003.45208",
+    "year": 2003,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Analysis of Principals’ Decision-Making: A Literature Study",
+    "doi": "10.35445/alishlah.v13i3.1353",
+    "year": 2021,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Superior outcomes and high-risk features with carfilzomib, lenalidomide, and dexamethasone combination therapy for patients with relapsed and refractory multiple myeloma: Results of the multicenter KMMWP2201 study",
+    "doi": "10.3324/haematol.2024.285534",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Library Information System Audit Senayan Library Management System (SLiMS) Using ISO 9126",
+    "doi": "",
+    "year": 2018,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Addressing Bias in Generative AI: Challenges and Research Opportunities in Information Management",
+    "doi": "10.1016/j.im.2025.104103",
+    "year": 2025,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "IoT-Driven Smart Management in Broiler Farming: Simulation of Remote Sensing and Control Systems",
+    "doi": "10.1109/temsconlatam65810.2025.11238529",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Optimal service resource management strategy for IoT-based health information system considering value co-creation of users",
+    "doi": "10.1108/imds-03-2023-0173",
+    "year": 2022,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A1_school_mis",
+    "title": "Information Flow in Computational Systems",
+    "doi": "10.1109/tit.2020.2987806",
+    "year": 2019,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Optimize education resource based on developing information system for deepening School-enterprise cooperation",
+    "doi": "10.2991/cetcu-17.2017.85",
+    "year": 2017,
+    "reason": "Published before 2018 (2017)"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "School-enterprise Cooperation in Tourism Education of \"Dual System\"",
+    "doi": "10.38007/proceedings.0000552",
+    "year": 2020,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Towards an Enterprise System Learning Environment to improve the Competence-Building for Enterprise Systems in Higher Education",
+    "doi": "10.1007/978-3-642-16419-4_33",
+    "year": 2010,
+    "reason": "Published before 2018 (2010)"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Strategic assessment of factors that create a resistance to change during the implementation of Enterprise Resource Planning (ERP) systems. The case of Lebanese organizations",
+    "doi": "10.38039/2214-4625.1015",
+    "year": 2022,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Efficiency of application of innovative technologies in the organization of practical training",
+    "doi": "10.21686/1818-4243-2019-2-14-22",
+    "year": 2019,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Global Carbon Budget 2025",
+    "doi": "10.5194/essd-18-3211-2026",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "A2_edu_eis",
+    "title": "Covid-19 pandemic: A necessary catalyst for e-learning adoption and application",
+    "doi": "10.18489/sacj.v35i1.1080",
+    "year": 2023,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "B1_togaf_edu",
+    "title": "The ADM Method",
+    "doi": "10.1016/b978-0-12-419984-2.00002-1",
+    "year": 2014,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "B1_togaf_edu",
+    "title": "Enterprise Architecture Design Using the Togaf Architecture Development Method (Togaf-Adm) Framework at The Library of SMAN 22 Jakarta",
+    "doi": "10.53697/jkomitek.v5i2.3327",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "B2_ea_blueprint",
+    "title": "Developing Information Architecture Using SAP EAD",
+    "doi": "10.1007/978-1-4842-8575-6_6",
+    "year": 2022,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+    "doi": "",
+    "year": 2012,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "Pulsar Science with the SKA Observatory",
+    "doi": "",
+    "year": 2025,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "What Does Information Science Offer for Data Science Research?: A Review of Data and Information Ethics Literature",
+    "doi": "10.2478/jdis-2022-0018",
+    "year": 2025,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "Contributions from cognitive research to mathematics and science education",
+    "doi": "",
+    "year": 2007,
+    "reason": "Published before 2018 (2007)"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "Implementing an online pharmaceutical service using design science research",
+    "doi": "10.1186/s12911-017-0428-2",
+    "year": 2017,
+    "reason": "Published before 2018 (2017)"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "Supporting secure and efficient collaborative health information exchange: A hybrid blockchain and ontology based approach",
+    "doi": "10.1016/j.bcra.2024.100248",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "C1_dsrm_is",
+    "title": "A Practical Framework for Value Creation in Health Information Systems From an Ecosystem Perspective: Evaluated in the South African Context",
+    "doi": "10.3389/fpsyg.2022.637883",
+    "year": 2022,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Data Integration in the Geospatial Semantic Web",
+    "doi": "10.4018/978-1-60566-894-9.ch013",
+    "year": 2010,
+    "reason": "Published before 2018 (2010)"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Enhancing Health Information systems Integration and Interoperability through Smart Healthcare Data Hubs",
+    "doi": "10.52783/jisem.v10i31s.5108",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Health Information Systems (His) Integration and Interoperability Frameworks",
+    "doi": "10.2139/ssrn.6362339",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "THE ISPRS-EUROSDR GEOBIM BENCHMARK 2019",
+    "doi": "10.5194/isprs-archives-xliii-b5-2020-227-2020",
+    "year": 2020,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Clinical Laboratory Terminology Standardization for Semantic Interoperability Using a Large Language Model–Based Agent: Methodological Study",
+    "doi": "10.2196/92499",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Developing a SNOMED CT–Based Value Set to Document Symptoms and Diagnoses for Adverse Drug Events: Mixed Methods Study",
+    "doi": "10.2196/70167",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "CIDOC CRM-Based Knowledge Graph Construction for Cultural Heritage Using Large Language Models",
+    "doi": "10.3390/app152212063",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Modelovanje georeferenciranih podataka u katastru nepokretnosti primenom ISO 19100 serije standarda / Spatial data modeling in the real estate cadastre using ISO 19100 series of standards",
+    "doi": "10.5937/vojtehg1001185p",
+    "year": 2010,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Examining Healthcare Practitioners&rsquo; Perceptions of Virtual Physicians, mHealth Applications, and Barriers to Adoption: Insights for Improving Patient Care and Digital Health Integration",
+    "doi": "",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "HAPI-FHIR Server Implementation to Enhancing Interoperability among Primary Care Health Information Systems in Sri Lanka: Review of the Technical Use Case",
+    "doi": "",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Data Encoding for Byzantine-Resilient Distributed Optimization",
+    "doi": "",
+    "year": 2019,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Byzantine-Resilient SGD in High Dimensions on Heterogeneous Data",
+    "doi": "",
+    "year": 2020,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "Constraints on dark energy from H II starburst galaxy apparent magnitude versus redshift data",
+    "doi": "10.1016/j.physletb.2012.07.011",
+    "year": 2011,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "TerraGen: A Unified Multi-Task Layout Generation Framework for Remote Sensing Data Augmentation",
+    "doi": "",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "D1_is_integration",
+    "title": "AeroGen: Enhancing Remote Sensing Object Detection with Diffusion-Driven Data Generation",
+    "doi": "",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "E1_admin_efficiency",
+    "title": "An Introduction to Workflow and Business Process Management",
+    "doi": "10.1007/978-1-4842-3345-0_1",
+    "year": 2017,
+    "reason": "Published before 2018 (2017)"
+  },
+  {
+    "tag": "E1_admin_efficiency",
+    "title": "The ProcessMaker Workflow Designer",
+    "doi": "10.1007/978-1-4842-3345-0_3",
+    "year": 2017,
+    "reason": "Published before 2018 (2017)"
+  },
+  {
+    "tag": "E1_admin_efficiency",
+    "title": "Business Process Automation and Efficiency Improvement",
+    "doi": "10.59646/723/13",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "E1_admin_efficiency",
+    "title": "Dynamic Workflow",
+    "doi": "10.1007/978-3-642-03121-2_4",
+    "year": 2009,
+    "reason": "Published before 2018 (2009)"
+  },
+  {
+    "tag": "E1_admin_efficiency",
+    "title": "Business Process Reengineering in Water Billing Administration: A Case Study of KPAB Gang Gedang Mas",
+    "doi": "10.32520/stmsi.v15i2.5827",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Evaluasi Sistem Informasi Distribusi Es Kristal Berbasis Web Menggunakan System Usability Scale (SUS) dan User Acceptance Testing (UAT)",
+    "doi": "10.36085/jsai.v9i1.9748",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "USABILITY AND USER EXPERIENCE TESTING OF THE THREADS APPLICATION USING THE SYSTEM USABILITY SCALE (SUS) AND USER EXPERIENCE QUESTIONNAIRE (UEQ)",
+    "doi": "10.26740/jeisbi.v5i3.63909",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "PENGUJIAN USABILITY PARAHITA INFORMATION SYSTEM (PARIS) MENGGUNAKAN SYSTEM USABILITY SCALE (SUS)",
+    "doi": "10.54771/4j4ffx34",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "An Overview of the System Usability Scale in Library Website and System Usability Testing",
+    "doi": "10.3998/weave.12535642.0001.602",
+    "year": 2017,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Multilingual Framework for Risk Assessment and Symptom Tracking (MRAST)",
+    "doi": "10.3390/s24041101",
+    "year": 2024,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Implementation of  Role-Based Access Control (RBAC) in a Drug Stock Management Information System",
+    "doi": "10.32520/stmsi.v15i2.5958",
+    "year": 2026,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Facility Reservation System with Priority-Based Internal-External Conflict Resolution",
+    "doi": "10.30871/jaic.v10i5.13761",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Brain-IT: Targeting the brain using information technology for secondary prevention of mild neurocognitive disorder",
+    "doi": "10.36950/2024.2ciss021",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "F1_sus_uat",
+    "title": "Overview of a User-Centered, Mixed-Methods Process for Designing Interconnected and Focused Mobile Applications on Patient Care Environment (InterFACE): Augmented-Reality Decision Support System for Pediatric Resuscitation",
+    "doi": "10.2196/78144",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "The Components of TOGAF Architecture",
+    "doi": "10.1016/b978-0-12-419984-2.00003-3",
+    "year": 2014,
+    "reason": "Published before 2018 (2014)"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "TOGAF®",
+    "doi": "10.1016/b978-0-12-419984-2.00001-x",
+    "year": 2014,
+    "reason": "Published before 2018 (2014)"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "Modeling Enterprise Architecture with TOGAF",
+    "doi": "10.1016/c2013-0-12657-8",
+    "year": 2014,
+    "reason": "Published before 2018 (2014)"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "Introduction to TOGAF Models",
+    "doi": "10.1016/b978-0-12-419984-2.00006-9",
+    "year": 2014,
+    "reason": "Published before 2018 (2014)"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "Bibliography",
+    "doi": "10.1016/b978-0-12-419984-2.09994-8",
+    "year": 2014,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G1_ea_prototype_eval",
+    "title": "Copyright",
+    "doi": "10.1016/b978-0-12-419984-2.09992-4",
+    "year": 2014,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G2_togaf_sekolah",
+    "title": "Perancangan Arsitektur Enterprise Untuk Perguruan Tinggi Swasta Menggunakan Togaf Adm",
+    "doi": "10.33364/algoritma/v.12-2.548",
+    "year": 2015,
+    "reason": "Published before 2018 (2015)"
+  },
+  {
+    "tag": "G2_togaf_sekolah",
+    "title": "Perancangan Arsitektur Enterprise Sistem Informasi Dengan Menggunakan Togaf-Adm ( Studi Kasus Dinas Perhubungan Kab. Garut )",
+    "doi": "10.33364/algoritma/v.13-2.443",
+    "year": 2016,
+    "reason": "Published before 2018 (2016)"
+  },
+  {
+    "tag": "G2_togaf_sekolah",
+    "title": "PERANCANGAN ARSITEKTUR ENTERPRISE STP SAHID MENGGUNAKAN TOGAF ADM",
+    "doi": "10.35706/syji.v4i2.337",
+    "year": 2015,
+    "reason": "Published before 2018 (2015)"
+  },
+  {
+    "tag": "G5_blackbox_uat_sus",
+    "title": "Pengembangan Website Harga Bapokting Real-time dengan Extreme Programming dan Integrasi API SILINDA",
+    "doi": "10.52158/98c7mh73",
+    "year": 2025,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G5_blackbox_uat_sus",
+    "title": "Frontend Implementation on EngVenture Application at IntSys Research Lab",
+    "doi": "10.30871/jaic.v9i6.11337",
+    "year": 2025,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G5_blackbox_uat_sus",
+    "title": "React-Based Static Website Development for Decision Support System Using ROC and SAW: A Case Study on Hedonic Preferences  of Chicken Meatballs",
+    "doi": "10.33795/jtim.v18i1.9985",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G5_blackbox_uat_sus",
+    "title": "An Intelligent Web-Based Mental Health Management Platform with Rule-Based Music Therapy Recommendation",
+    "doi": "10.30871/jaic.v9i6.10799",
+    "year": 2025,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Power systems management and associated information exchange. Data and communications security",
+    "doi": "10.3403/30489397",
+    "year": 1970,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Power systems management and associated information exchange. Data and communications security",
+    "doi": "10.3403/30369353u",
+    "year": 1970,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Power systems management and associated information exchange - Data and communications security",
+    "doi": "10.3403/30369353",
+    "year": 1970,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Power systems management and associated information exchange. Data and communications security",
+    "doi": "10.3403/30203612",
+    "year": 1970,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "An Introduction to Role-Based Access Control",
+    "doi": "10.1201/9781439833032-67",
+    "year": 2007,
+    "reason": "Published before 2018 (2007)"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Power systems management and associated information exchange. Data and communications security",
+    "doi": "10.3403/30203612u",
+    "year": 1970,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "An Introduction to Role-Based Access Control",
+    "doi": "10.1201/9781420003406-6",
+    "year": 2006,
+    "reason": "Published before 2018 (2006)"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Machine learning approach to detect intruders in database based on hexplet data structure",
+    "doi": "10.1016/j.jesit.2015.12.001",
+    "year": 2016,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Securing healthcare information system through fuzzy based decision-making methodology",
+    "doi": "10.1177/14604582221135420",
+    "year": 2022,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Contextual Zero-Knowledge Authentication with IPFS-Backed Hyperledger Fabric for Privacy-Preserving Blood Supply Chain Management",
+    "doi": "10.3390/app16094182",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Prioritizing Food Quality Criteria for Risk Management in Digital Twin Supply Chains under Epidemic Conditions",
+    "doi": "",
+    "year": 2026,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Secure Sharing of Electronic Medical Records Based on Blockchain",
+    "doi": "10.1155/2024/5569121",
+    "year": 2024,
+    "reason": "Off-domain topic"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Research on Public Administration and Resource Allocation Based on Blockchain and Structured Occupational Therapy",
+    "doi": "10.1155/2022/2623656",
+    "year": 2022,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "G6_rbac_audit",
+    "title": "Role-task conditional-purpose policy model for privacy preserving data publishing",
+    "doi": "10.1016/j.aej.2017.05.029",
+    "year": 2017,
+    "reason": "Insufficient keyword relevance"
+  },
+  {
+    "tag": "C2_dsrm_core",
+    "title": "Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+    "doi": "",
+    "year": 2012,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "C2_dsrm_core",
+    "title": "Pulsar Science with the SKA Observatory",
+    "doi": "",
+    "year": 2025,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "C2_dsrm_core",
+    "title": "What Does Information Science Offer for Data Science Research?: A Review of Data and Information Ethics Literature",
+    "doi": "10.2478/jdis-2022-0018",
+    "year": 2025,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "C2_dsrm_core",
+    "title": "Contributions from cognitive research to mathematics and science education",
+    "doi": "",
+    "year": 2007,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "C2_dsrm_core",
+    "title": "Motivation, Design, and Ubiquity: A Discussion of Research Ethics and Computer Science",
+    "doi": "",
+    "year": 2007,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "D2_rbac_core",
+    "title": "Sampled-data control design for systems with quantized actuators",
+    "doi": "10.1016/j.ifacol.2022.11.30",
+    "year": 2022,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "D2_rbac_core",
+    "title": "Robust Nonlinear Optimal Control via System Level Synthesis",
+    "doi": "10.3929/ethz-b-000744470",
+    "year": 2023,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "D2_rbac_core",
+    "title": "Control of a Rigid Wing Pumping Airborne Wind Energy System in all Operational Phases",
+    "doi": "10.1016/j.conengprac.2021.104794",
+    "year": 2020,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "D2_rbac_core",
+    "title": "On $\\ell_2$-performance of weakly-hard real-time control systems",
+    "doi": "10.1016/j.ejcon.2024.101056",
+    "year": 2023,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "D2_rbac_core",
+    "title": "Exponential input-to-state stabilization of a class of diagonal boundary control systems with delay boundary control",
+    "doi": "10.1016/j.sysconle.2020.104651",
+    "year": 2020,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "DAMEWARE - Data Mining & Exploration Web Application Resource",
+    "doi": "",
+    "year": 2016,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "APFEL Web: a web-based application for the graphical visualization of parton distribution functions",
+    "doi": "10.1088/0954-3899/42/5/057001",
+    "year": 2014,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "Semantic web technologies in sensor-based personal health monitoring systems: A systematic mapping study",
+    "doi": "10.1177/22104968261431426",
+    "year": 2023,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "EmPoWeb: Empowering Web Applications with Browser Extensions",
+    "doi": "",
+    "year": 2019,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "Analyzing Web Archives Through Topic and Event Focused Sub-collections",
+    "doi": "10.1145/2908131.2908175",
+    "year": 2016,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  },
+  {
+    "tag": "F2_sus_core",
+    "title": "SaGe: Web Preemption for Public SPARQL Query Services",
+    "doi": "10.1145/3308558.3313652",
+    "year": 2019,
+    "reason": "Excluded after screening: off-domain (astrophysics/control/sensor/unrelated web)"
+  }
+]
