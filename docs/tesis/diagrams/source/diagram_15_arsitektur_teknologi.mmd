@@ -1,0 +1,6 @@
+graph TB
+  Browser --> Vite[Vite / Static SPA]
+  Vite -->|/api| Granian[Granian ASGI Server]
+  Granian --> PG[PostgreSQL 17 / SQLite WAL]
+  Granian --> Redis[Redis 7]
+  Granian --> Media[PRIVATE_MEDIA_ROOT]
