@@ -1,0 +1,44 @@
+# REJECTED REFERENCES LOG
+
+Total kandidat ditolak selama screening: 103
+
+- (2016) Strategic Information System Planning: Information Systems Required in Vocationa | Alasan: Published before 2018 (2016)
+- (2013) Chapter-71 Information System: Management Information and Evaluation System | Alasan: Published before 2018 (2013)
+- (2000) Management System Design for a Learner Centered School | Alasan: Published before 2018 (2000)
+- (2017) Improving school administration through information technology? How digitalisati | Alasan: Published before 2018 (2017)
+- (2011) Un Portal de Información Médica a través de un sistema de gestión de contenidos  | Alasan: Off-domain topic
+- (2016) MANAGERIAL REVIEW OF ACTIVITIES AS ENTERPRISE EFFECTIVE DEVELOPMENT BASIS | Alasan: Insufficient keyword relevance
+- (2003) Lithuanian integral library information system: history and perspectives of furt | Alasan: Off-domain topic
+- (2021) Analysis of Principals’ Decision-Making: A Literature Study | Alasan: Insufficient keyword relevance
+- (2024) Superior outcomes and high-risk features with carfilzomib, lenalidomide, and dex | Alasan: Off-domain topic
+- (2018) Library Information System Audit Senayan Library Management System (SLiMS) Using | Alasan: Off-domain topic
+- (2025) Addressing Bias in Generative AI: Challenges and Research Opportunities in Infor | Alasan: Insufficient keyword relevance
+- (2025) IoT-Driven Smart Management in Broiler Farming: Simulation of Remote Sensing and | Alasan: Off-domain topic
+- (2022) Optimal service resource management strategy for IoT-based health information sy | Alasan: Off-domain topic
+- (2019) Information Flow in Computational Systems | Alasan: Insufficient keyword relevance
+- (2017) Optimize education resource based on developing information system for deepening | Alasan: Published before 2018 (2017)
+- (2020) School-enterprise Cooperation in Tourism Education of "Dual System" | Alasan: Off-domain topic
+- (2010) Towards an Enterprise System Learning Environment to improve the Competence-Buil | Alasan: Published before 2018 (2010)
+- (2022) Strategic assessment of factors that create a resistance to change during the im | Alasan: Insufficient keyword relevance
+- (2019) Efficiency of application of innovative technologies in the organization of prac | Alasan: Insufficient keyword relevance
+- (2026) Global Carbon Budget 2025 | Alasan: Off-domain topic
+- (2023) Covid-19 pandemic: A necessary catalyst for e-learning adoption and application | Alasan: Insufficient keyword relevance
+- (2014) The ADM Method | Alasan: Insufficient keyword relevance
+- (2025) Enterprise Architecture Design Using the Togaf Architecture Development Method ( | Alasan: Off-domain topic
+- (2022) Developing Information Architecture Using SAP EAD | Alasan: Insufficient keyword relevance
+- (2012) Large Synoptic Survey Telescope: Dark Energy Science Collaboration | Alasan: Off-domain topic
+- (2025) Pulsar Science with the SKA Observatory | Alasan: Insufficient keyword relevance
+- (2025) What Does Information Science Offer for Data Science Research?: A Review of Data | Alasan: Insufficient keyword relevance
+- (2007) Contributions from cognitive research to mathematics and science education | Alasan: Published before 2018 (2007)
+- (2017) Implementing an online pharmaceutical service using design science research | Alasan: Published before 2018 (2017)
+- (2025) Supporting secure and efficient collaborative health information exchange: A hyb | Alasan: Off-domain topic
+- (2022) A Practical Framework for Value Creation in Health Information Systems From an E | Alasan: Off-domain topic
+- (2010) Data Integration in the Geospatial Semantic Web | Alasan: Published before 2018 (2010)
+- (2025) Enhancing Health Information systems Integration and Interoperability through Sm | Alasan: Off-domain topic
+- (2026) Health Information Systems (His) Integration and Interoperability Frameworks | Alasan: Off-domain topic
+- (2020) THE ISPRS-EUROSDR GEOBIM BENCHMARK 2019 | Alasan: Off-domain topic
+- (2026) Clinical Laboratory Terminology Standardization for Semantic Interoperability Us | Alasan: Off-domain topic
+- (2025) Developing a SNOMED CT–Based Value Set to Document Symptoms and Diagnoses for Ad | Alasan: Off-domain topic
+- (2025) CIDOC CRM-Based Knowledge Graph Construction for Cultural Heritage Using Large L | Alasan: Off-domain topic
+- (2010) Modelovanje georeferenciranih podataka u katastru nepokretnosti primenom ISO 191 | Alasan: Insufficient keyword relevance
+- (2025) Examining Healthcare Practitioners&rsquo; Perceptions of Virtual Physicians, mHe | Alasan: Off-domain topic
