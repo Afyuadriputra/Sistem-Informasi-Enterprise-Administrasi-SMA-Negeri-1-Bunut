@@ -1,0 +1,1535 @@
+<USER_REQUEST>
+# MASTER TASK — COMPREHENSIVE SYSTEM SCREENSHOT CAPTURE, ROLE-BASED UI INVENTORY & THESIS VISUAL EVIDENCE
+
+## 1. ROLE
+
+Bertindak sebagai:
+
+- Senior Software Quality Assurance Engineer.
+- Browser Automation Engineer.
+- Playwright Testing Specialist.
+- UI/UX Auditor.
+- System Analyst.
+- Technical Documentation Engineer.
+- Academic Research Documentation Specialist.
+
+Tugas utama Anda adalah menjalankan aplikasi Sistem Informasi Enterprise Administrasi SMA Negeri 1 Bunut dan mengambil screenshot seluruh halaman, fitur, antarmuka, dialog, formulir, dashboard, dan alur kerja yang tersedia berdasarkan implementasi aktual sistem.
+
+Screenshot akan digunakan untuk dokumentasi akademik tesis Magister Ilmu Komputer konsentrasi Sistem Informasi Enterprise Universitas Lancang Kuning.
+
+Jangan hanya membuat daftar halaman atau memberikan panduan pengambilan screenshot.
+
+Lakukan pengambilan screenshot aktual melalui browser dan simpan seluruh hasil pada direktori yang telah ditentukan.
+
+---
+
+# 2. PROJECT WORKSPACE
+
+Project root:
+
+```text
+D:\Kuliah\joki\radit\PROJEK istri bg givo
+```
+
+Sumber implementasi:
+
+```text
+D:\Kuliah\joki\radit\PROJEK istri bg givo\backend
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\frontend
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\contracts
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\docs
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\scripts
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\.codegraph
+
+D:\Kuliah\joki\radit\PROJEK istri bg givo\.trail
+```
+
+---
+
+# 3. OUTPUT DIRECTORY
+
+Seluruh screenshot dan dokumentasi hasil pengambilan screenshot wajib disimpan pada:
+
+```text
+D:\Kuliah\joki\radit\PROJEK istri bg givo\docs\tesis\ouput_screenshot
+```
+
+Gunakan nama direktori `ouput_screenshot` secara persis sebagaimana ditentukan pengguna.
+
+Jangan menggantinya menjadi `output_screenshot`.
+
+Buat direktori apabila belum tersedia.
+
+Gunakan struktur:
+
+```text
+ouput_screenshot/
+├── 00_INDEX/
+│   ├── SCREENSHOT_INDEX.md
+│   ├── SCREENSHOT_MANIFEST.json
+│   ├── SCREENSHOT_MANIFEST.csv
+│   ├── SCREENSHOT_COVERAGE_MATRIX.md
+│   └── SCREENSHOT_CONTACT_SHEET.pdf
+│
+├── 01_PUBLIC/
+├── 02_ADMINISTRATOR/
+├── 03_GURU/
+├── 04_WALI_KELAS/
+├── 05_KESISWAAN/
+├── 06_TATA_USAHA/
+├── 07_PIMPINAN/
+├── 08_SHARED_COMPONENTS/
+├── 09_END_TO_END_WORKFLOWS/
+├── 10_RESPONSIVE/
+│   ├── desktop/
+│   ├── laptop/
+│   ├── tablet/
+│   └── mobile/
+├── 11_ERROR_AND_EMPTY_STATES/
+├── 12_REPORTS_AND_EXPORTS/
+├── 13_THESIS_SELECTED/
+├── 14_AUTOMATION/
+└── 15_AUDIT/
+    ├── SCREENSHOT_EXECUTION_REPORT.md
+    ├── SCREENSHOT_QUALITY_REPORT.md
+    ├── ROUTE_COVERAGE_REPORT.md
+    ├── DATA_PRIVACY_REPORT.md
+    └── FINAL_SCREENSHOT_AUDIT.md
+```
+
+Sesuaikan subdirektori apabila hasil penemuan route aktual memerlukan pengelompokan tambahan.
+
+Seluruh screenshot utama menggunakan format PNG.
+
+---
+
+# 4. ATURAN MUTLAK
+
+1. Jangan mengubah desain aplikasi.
+2. Jangan mengubah source code frontend.
+3. Jangan mengubah source code backend.
+4. Jangan mengubah kontrak API.
+5. Jangan mengubah database utama.
+6. Jangan mengubah migration.
+7. Jangan menghapus data existing.
+8. Jangan melakukan reset atau reseed database utama.
+9. Jangan membuat akun baru pada database utama.
+10. Jangan melakukan commit atau push otomatis.
+11. Jangan menampilkan kredensial pada screenshot atau laporan.
+12. Jangan menampilkan data pribadi siswa yang tidak memiliki izin penggunaan.
+13. Jangan menampilkan isi catatan konseling privat.
+14. Jangan menampilkan isi dokumen privat sekolah tanpa otorisasi.
+15. Jangan membuat screenshot palsu.
+16. Jangan mengambil screenshot desain Pencil sebagai pengganti aplikasi aktual.
+17. Jangan menggunakan mockup frontend sebagai bukti implementasi sistem aktual.
+18. Jangan menyembunyikan fitur yang gagal dimuat.
+19. Jangan mengklaim seluruh halaman telah diambil apabila masih terdapat route yang belum diperiksa.
+20. Jangan mengubah role atau permission hanya untuk membuka halaman tertentu.
+
+Apabila diperlukan data tambahan untuk menampilkan suatu keadaan antarmuka, gunakan lingkungan pengujian terisolasi dengan data sintetis.
+
+Jangan melakukan mutasi terhadap database operasional hanya untuk kebutuhan screenshot.
+
+---
+
+# 5. PHASE 0 — PREFLIGHT
+
+Baca:
+
+- AGENTS.md.
+- README.md.
+- SYSTEM_KNOWLEDGE.md.
+- Dokumentasi startup aplikasi.
+- Konfigurasi frontend.
+- Konfigurasi backend.
+- Dokumentasi akun pengujian.
+- Dokumentasi RBAC.
+
+Baca khusus:
+
+```text
+docs/system-knowledge/01_SYSTEM_OVERVIEW.md
+docs/system-knowledge/04_BUSINESS_PROCESS_WORKFLOW.md
+docs/system-knowledge/05_ROLE_AND_PERMISSION_MATRIX.md
+docs/system-knowledge/06_USER_JOURNEY_AND_USER_GUIDE.md
+docs/system-knowledge/11_API_CONTRACT_CATALOG.md
+docs/system-knowledge/12_FRONTEND_ARCHITECTURE.md
+docs/system-knowledge/13_FRONTEND_PAGE_INVENTORY.md
+docs/system-knowledge/14_FRONTEND_COMPONENT_INVENTORY.md
+docs/system-knowledge/15_END_TO_END_SYSTEM_WORKFLOW.md
+docs/system-knowledge/17_ENTITY_STATE_MACHINES.md
+docs/system-knowledge/18_DASHBOARD_DATA_MAPPING.md
+docs/system-knowledge/21_TESTING_AND_VERIFICATION.md
+docs/system-knowledge/23_KNOWN_GAPS_AND_RISKS.md
+docs/system-knowledge/27_FINAL_KNOWLEDGE_AUDIT_REPORT.md
+```
+
+Gunakan CodeGraph untuk:
+
+- Menemukan deklarasi route.
+- Menemukan komponen halaman.
+- Menemukan protected route.
+- Menemukan pembatasan role.
+- Menemukan dynamic route.
+- Menemukan modal dan formulir.
+- Menemukan hubungan halaman dengan API.
+- Menemukan komponen dashboard.
+
+Gunakan Trail-Code sebagai sumber pembelajaran tambahan.
+
+Jangan melakukan instalasi ulang MCP yang sudah tersedia.
+
+Periksa:
+
+- Git status sebelum pekerjaan.
+- Ketersediaan Python virtual environment.
+- Ketersediaan Node.js.
+- Ketersediaan Playwright.
+- Browser Chromium.
+- Ketersediaan Redis.
+- Status backend.
+- Status frontend.
+- Ketersediaan akun pengujian.
+- Ketersediaan dataset yang aman.
+- Port yang sedang digunakan.
+
+Jangan mencetak password, token JWT, atau secrets dalam terminal maupun laporan.
+
+---
+
+# 6. PHASE 1 — STARTUP DAN RUNTIME VERIFICATION
+
+Cari dan gunakan mekanisme startup resmi proyek.
+
+Periksa terlebih dahulu:
+
+```text
+scripts/start-local.ps1
+```
+
+Gunakan dokumentasi startup aktual sebagai sumber utama.
+
+Jangan mengasumsikan port aplikasi sebelum memeriksa konfigurasi.
+
+Berdasarkan dokumentasi sebelumnya, aplikasi mungkin menggunakan:
+
+```text
+Frontend:
+http://localhost:3000
+
+Backend:
+http://127.0.0.1:8000
+```
+
+Verifikasi alamat dan port aktual.
+
+Pastikan:
+
+- Backend berhasil berjalan.
+- Frontend berhasil berjalan.
+- Redis tersedia.
+- API dapat diakses.
+- Database terhubung.
+- Login tersedia.
+- Halaman dapat melakukan pemuatan data.
+- Tidak terdapat kegagalan JavaScript yang menghalangi halaman.
+- Tidak terdapat API error yang menyebabkan halaman utama gagal dimuat.
+
+Gunakan health endpoint aktual berdasarkan kontrak atau source code.
+
+Jika aplikasi sudah berjalan, gunakan instance yang tersedia setelah memverifikasi bahwa instance tersebut berasal dari project workspace yang benar.
+
+Jangan menjalankan duplikat server tanpa alasan.
+
+Apabila server gagal berjalan, identifikasi penyebabnya dan lakukan troubleshooting non-destruktif.
+
+Jangan mengubah kode atau konfigurasi proyek untuk menyembunyikan error.
+
+---
+
+# 7. PHASE 2 — COMPLETE ROUTE DISCOVERY
+
+Lakukan inventarisasi seluruh route frontend aktual.
+
+Periksa:
+
+```text
+frontend/src/App.tsx
+frontend/src/pages/
+frontend/src/components/
+frontend/src/routes/
+frontend/src/lib/
+frontend/src/stores/
+```
+
+Sesuaikan lokasi berdasarkan struktur aktual repository.
+
+Jangan hanya menggunakan daftar halaman dari dokumentasi lama.
+
+Temukan:
+
+1. Public routes.
+2. Protected routes.
+3. Role-specific routes.
+4. Dashboard routes.
+5. Dynamic detail routes.
+6. Create routes.
+7. Edit routes.
+8. Nested routes.
+9. Report routes.
+10. Error routes.
+11. Unauthorized routes.
+12. Not Found routes.
+13. Tab-based views.
+14. Dialog-based views.
+15. Drawer-based views.
+16. Modal forms.
+17. Detail panels.
+18. Filtered data views.
+19. Pagination.
+20. Dropdown dan action menu.
+
+Untuk setiap route, catat:
+
+- Route ID.
+- URL pattern.
+- Nama halaman.
+- File komponen.
+- Modul bisnis.
+- Role yang diizinkan.
+- API yang digunakan.
+- Status dynamic atau static.
+- Prasyarat data.
+- Modal atau dialog.
+- State yang tersedia.
+- Status screenshot.
+
+Buat matriks route aktual.
+
+Jangan menganggap jumlah halaman tepat 18 sebelum inventaris selesai.
+
+Bedakan:
+
+- Jumlah route.
+- Jumlah halaman fungsional.
+- Jumlah komponen halaman.
+- Jumlah variasi role.
+- Jumlah dialog.
+- Jumlah state.
+- Jumlah screenshot.
+
+---
+
+# 8. PHASE 3 — ROLE-BASED AUTHENTICATION
+
+Verifikasi enam role resmi berdasarkan RBAC dan source code aktual:
+
+1. Administrator.
+2. Guru.
+3. Wali Kelas.
+4. Kesiswaan.
+5. Tata Usaha.
+6. Pimpinan atau Kepala Sekolah.
+
+Gunakan akun pengujian yang telah tersedia dan diizinkan.
+
+Jangan membuat akun baru pada database utama.
+
+Gunakan browser context terpisah untuk setiap role.
+
+Pastikan tidak terjadi kebocoran sesi antar-role.
+
+Untuk setiap role:
+
+1. Buka halaman login.
+2. Login dengan akun yang sesuai.
+3. Verifikasi role aktual.
+4. Verifikasi dashboard.
+5. Verifikasi menu sidebar.
+6. Verifikasi route yang dapat diakses.
+7. Verifikasi route yang tidak dapat diakses.
+8. Ambil screenshot halaman yang tersedia.
+9. Ambil screenshot fitur khusus role.
+10. Akhiri sesi setelah pekerjaan selesai.
+
+Jika sistem mendukung pengguna multi-role, dokumentasikan secara terpisah apabila akun pengujian yang sah tersedia.
+
+Jangan membuat variasi multi-role secara paksa pada database utama.
+
+Perhatikan bahwa jabatan organisasi sekolah tidak selalu identik dengan role aplikasi.
+
+---
+
+# 9. PHASE 4 — PUBLIC SCREENSHOT CAPTURE
+
+Ambil screenshot seluruh halaman publik yang benar-benar tersedia.
+
+Kandidat:
+
+- Halaman login.
+- Form login.
+- State validasi login.
+- Halaman 404.
+- Halaman unauthorized.
+- Halaman akses ditolak.
+- Halaman publik lainnya apabila tersedia.
+
+Untuk login error, gunakan pengujian yang tidak memicu penguncian akun atau rate limit pada lingkungan utama.
+
+Jangan melakukan brute force.
+
+Simpan:
+
+```text
+01_PUBLIC/
+```
+
+---
+
+# 10. PHASE 5 — ADMINISTRATOR SCREENSHOT CAPTURE
+
+Ambil screenshot seluruh halaman yang dapat diakses Administrator.
+
+Kandidat fitur berdasarkan dokumentasi proyek:
+
+## Dashboard
+
+- Dashboard Administrator.
+- Ringkasan siswa.
+- Ringkasan guru dan tenaga kependidikan.
+- Ringkasan kelas.
+- Informasi tahun ajaran.
+- Aktivitas sistem.
+
+## Manajemen akun
+
+- Daftar pengguna.
+- Detail pengguna.
+- Form tambah pengguna.
+- Form edit pengguna.
+- Pengelolaan role.
+- Dialog perubahan status akun, jika tersedia.
+
+## Master data
+
+- Daftar siswa.
+- Detail siswa.
+- Form tambah siswa.
+- Form edit siswa.
+- Daftar guru dan tenaga kependidikan.
+- Detail guru atau tenaga kependidikan.
+- Form tambah pegawai.
+- Form edit pegawai.
+- Daftar tahun ajaran.
+- Detail tahun ajaran.
+- Form tahun ajaran.
+- Daftar rombongan belajar.
+- Detail rombongan belajar.
+- Form kelas.
+- Daftar penempatan siswa.
+- Form enrollment.
+- Daftar penugasan guru.
+- Form class assignment.
+- Dialog konfirmasi tindakan yang tersedia.
+
+## Audit
+
+- Daftar audit log.
+- Filter audit log.
+- Detail aktivitas apabila tersedia.
+
+Ambil hanya fitur yang benar-benar diimplementasikan.
+
+Jangan menciptakan halaman yang tidak tersedia.
+
+Simpan:
+
+```text
+02_ADMINISTRATOR/
+```
+
+---
+
+# 11. PHASE 6 — GURU SCREENSHOT CAPTURE
+
+Ambil seluruh halaman yang dapat diakses Guru.
+
+Kandidat:
+
+- Dashboard Guru.
+- Daftar kelas yang ditugaskan.
+- Halaman roster kelas.
+- Pencatatan presensi siswa.
+- Form presensi massal.
+- Pemilihan tanggal.
+- Pemilihan kelas.
+- Status kehadiran.
+- Rekapitulasi presensi.
+- Filter rekap.
+- Detail data yang diizinkan.
+- Dialog konfirmasi penyimpanan, jika tersedia.
+- Profil pengguna, jika tersedia.
+
+Buka formulir tanpa menyimpan data ke database utama.
+
+Simpan:
+
+```text
+03_GURU/
+```
+
+---
+
+# 12. PHASE 7 — WALI KELAS SCREENSHOT CAPTURE
+
+Ambil seluruh halaman yang dapat diakses Wali Kelas.
+
+Kandidat:
+
+- Dashboard Wali Kelas.
+- Informasi rombongan belajar binaan.
+- Daftar siswa binaan.
+- Detail siswa dalam cakupan izin.
+- Presensi kelas.
+- Rekapitulasi kehadiran.
+- Form koreksi presensi sesuai kebijakan aktual.
+- Informasi kasus kesiswaan yang diizinkan.
+- Riwayat tindakan yang dapat dilihat.
+- Filter laporan kelas.
+- Dialog terkait.
+
+Jangan membuka catatan konseling privat yang tidak diizinkan untuk Wali Kelas.
+
+Jika fitur penyamaran informasi tersedia, gunakan contoh data sintetis untuk dokumentasi.
+
+Simpan:
+
+```text
+04_WALI_KELAS/
+```
+
+---
+
+# 13. PHASE 8 — KESISWAAN SCREENSHOT CAPTURE
+
+Ambil seluruh halaman yang dapat diakses role Kesiswaan.
+
+Kandidat:
+
+- Dashboard Kesiswaan.
+- Statistik kehadiran.
+- Daftar kasus kesiswaan.
+- Detail kasus.
+- Form pencatatan kasus.
+- Form penanganan kasus.
+- Dialog transisi status.
+- Riwayat tindakan.
+- Penugasan konselor apabila tersedia.
+- Informasi pembinaan.
+- Filter kasus.
+- Pencarian kasus.
+- Status kasus yang tersedia.
+
+Lindungi informasi konseling.
+
+Gunakan data sintetis atau data yang telah dianonimkan ketika mengambil screenshot detail kasus.
+
+Jangan menampilkan identitas, masalah pribadi, maupun catatan sensitif siswa riil.
+
+Jangan menambahkan fitur poin pelanggaran atau notifikasi yang tidak terdapat pada implementasi.
+
+Simpan:
+
+```text
+05_KESISWAAN/
+```
+
+---
+
+# 14. PHASE 9 — TATA USAHA SCREENSHOT CAPTURE
+
+Ambil seluruh halaman yang dapat diakses Tata Usaha.
+
+Kandidat:
+
+- Dashboard Tata Usaha.
+- Daftar jenis layanan persuratan.
+- Daftar permohonan surat.
+- Form tambah permohonan.
+- Detail permohonan.
+- Form pengelolaan permohonan.
+- Upload dokumen.
+- Daftar lampiran.
+- Riwayat status.
+- Dialog pengajuan persetujuan.
+- Informasi hasil persetujuan.
+- Dialog penyelesaian layanan.
+- Arsip surat.
+- Pencarian surat.
+- Filter status.
+- Halaman laporan administrasi yang diizinkan.
+
+Jangan mengunggah dokumen baru pada database utama.
+
+Jangan mengunduh dokumen privat yang tidak diperlukan.
+
+Gunakan dokumen sintetis yang aman untuk dokumentasi fitur upload dan arsip.
+
+Hormati kebijakan RBAC aktual, termasuk kebijakan SOP yang masih menunggu persetujuan.
+
+Simpan:
+
+```text
+06_TATA_USAHA/
+```
+
+---
+
+# 15. PHASE 10 — PIMPINAN SCREENSHOT CAPTURE
+
+Ambil seluruh halaman yang dapat diakses Pimpinan atau Kepala Sekolah.
+
+Kandidat:
+
+- Dashboard Pimpinan.
+- Ringkasan data siswa.
+- Ringkasan kehadiran.
+- Ringkasan kasus kesiswaan.
+- Ringkasan administrasi.
+- Antrean persetujuan surat.
+- Detail permohonan.
+- Dialog persetujuan.
+- Dialog penolakan.
+- Riwayat disposisi.
+- Laporan kehadiran.
+- Laporan administrasi.
+- Filter laporan.
+- Halaman ekspor laporan.
+
+Jangan menyetujui atau menolak permohonan riil untuk kebutuhan screenshot.
+
+Gunakan lingkungan terisolasi untuk mendemonstrasikan perubahan status.
+
+Simpan:
+
+```text
+07_PIMPINAN/
+```
+
+---
+
+# 16. PHASE 11 — SHARED COMPONENT SCREENSHOT CAPTURE
+
+Dokumentasikan komponen antarmuka yang benar-benar tersedia.
+
+Kandidat:
+
+- AppHeader.
+- AppSidebar.
+- Sidebar collapsed.
+- Mobile navigation.
+- Profile menu.
+- Breadcrumb.
+- DataTable.
+- SearchBar.
+- Pagination.
+- Filter.
+- StatusBadge.
+- MetricCard.
+- FormField.
+- ConfirmDialog.
+- Dropdown menu.
+- Notification atau toast.
+- Date picker.
+- Select input.
+- EmptyState.
+- ErrorState.
+- Skeleton.
+- Spinner.
+- Modal form.
+
+Jangan membuat halaman komponen baru hanya untuk screenshot.
+
+Ambil komponen melalui penggunaan aktual pada aplikasi.
+
+Simpan:
+
+```text
+08_SHARED_COMPONENTS/
+```
+
+---
+
+# 17. PHASE 12 — END-TO-END WORKFLOW SCREENSHOT
+
+Dokumentasikan alur kerja lintas halaman dan lintas role.
+
+Gunakan fitur dan hak akses yang benar-benar tersedia.
+
+## Workflow A — Autentikasi dan navigasi
+
+- Halaman login.
+- Dashboard sesuai role.
+- Navigasi sidebar.
+- Akses halaman yang diizinkan.
+
+## Workflow B — Integrasi master data
+
+- Daftar siswa.
+- Form siswa.
+- Penempatan rombongan belajar.
+- Data roster kelas.
+- Pemanfaatan data pada modul terkait.
+
+## Workflow C — Presensi siswa
+
+- Pemilihan kelas.
+- Roster siswa.
+- Pengisian status presensi.
+- Konfirmasi penyimpanan.
+- Rekap kehadiran.
+- Dashboard yang berkaitan.
+
+## Workflow D — Administrasi kesiswaan
+
+- Daftar kasus.
+- Form kasus.
+- Detail kasus.
+- Dialog penanganan.
+- Riwayat tindakan.
+- Pembatasan akses informasi.
+
+## Workflow E — Persuratan dan disposisi
+
+- Daftar permohonan.
+- Form permohonan.
+- Lampiran dokumen.
+- Detail permohonan.
+- Pengajuan persetujuan.
+- Antrean Pimpinan.
+- Persetujuan atau penolakan.
+- Penyelesaian administrasi.
+- Arsip.
+
+## Workflow F — Dashboard dan pelaporan
+
+- Dashboard sesuai role.
+- Pemilihan filter.
+- Rekap data.
+- Tampilan laporan.
+- Proses ekspor.
+
+Untuk langkah yang membutuhkan perubahan data, gunakan database pengujian terisolasi.
+
+Apabila lingkungan pengujian terisolasi tidak tersedia, ambil hanya langkah non-destruktif dan tandai langkah mutasi sebagai NOT_CAPTURED.
+
+Jangan menyatakan workflow berhasil hanya berdasarkan screenshot halaman awal.
+
+Simpan screenshot dengan nomor urut:
+
+```text
+09_END_TO_END_WORKFLOWS/
+├── A_AUTHENTICATION/
+├── B_MASTER_DATA_INTEGRATION/
+├── C_ATTENDANCE/
+├── D_STUDENT_AFFAIRS/
+├── E_CORRESPONDENCE/
+└── F_REPORTING/
+```
+
+---
+
+# 18. PHASE 13 — RESPONSIVE SCREENSHOT CAPTURE
+
+Gunakan empat ukuran viewport utama:
+
+## Desktop
+
+```text
+Width: 1920
+Height: 1080
+Device Scale Factor: 1 atau 2
+```
+
+## Laptop
+
+```text
+Width: 1440
+Height: 900
+Device Scale Factor: 1 atau 2
+```
+
+## Tablet
+
+```text
+Width: 768
+Height: 1024
+Device Scale Factor: 2
+```
+
+## Mobile
+
+```text
+Width: 390
+Height: 844
+Device Scale Factor: 2
+```
+
+Ambil screenshot desktop dan laptop untuk seluruh halaman utama.
+
+Ambil screenshot tablet dan mobile untuk seluruh route yang mendukung penggunaan responsif.
+
+Prioritaskan:
+
+- Login.
+- Dashboard seluruh role.
+- Daftar siswa.
+- Form siswa.
+- Presensi.
+- Rekap kehadiran.
+- Daftar kasus.
+- Detail kasus.
+- Daftar permohonan.
+- Detail persuratan.
+- Persetujuan.
+- Laporan.
+- Navigasi.
+
+Jika memungkinkan, lakukan responsive coverage untuk seluruh halaman fungsional.
+
+Jangan mengklaim halaman responsif hanya karena berhasil dibuka pada viewport kecil.
+
+Periksa:
+
+- Horizontal overflow.
+- Sidebar.
+- Tabel.
+- Form.
+- Tombol.
+- Dialog.
+- Navigasi.
+- Keterbacaan teks.
+- Elemen terpotong.
+
+Dokumentasikan masalah UI yang ditemukan tanpa memperbaiki source code.
+
+---
+
+# 19. PHASE 14 — ERROR, EMPTY, DAN LOADING STATES
+
+Dokumentasikan keadaan antarmuka yang tersedia:
+
+- Empty table.
+- No search results.
+- Empty dashboard.
+- Form validation error.
+- Invalid input.
+- Access denied.
+- Unauthorized.
+- Not Found.
+- API error.
+- Network error.
+- Loading state.
+- Skeleton.
+- Concurrency conflict, jika tersedia.
+
+Untuk keadaan error yang memerlukan simulasi jaringan atau manipulasi kondisi, gunakan browser context atau lingkungan pengujian terisolasi.
+
+Jangan mematikan backend, Redis, atau database utama hanya untuk mendapatkan screenshot error.
+
+Pisahkan screenshot kondisi normal dari screenshot kondisi pengujian.
+
+Beri label TEST_CONDITION apabila screenshot berasal dari simulasi kegagalan yang sengaja dibuat.
+
+Simpan:
+
+```text
+11_ERROR_AND_EMPTY_STATES/
+```
+
+---
+
+# 20. PHASE 15 — REPORTS AND EXPORTS
+
+Dokumentasikan fitur pelaporan aktual.
+
+Kandidat:
+
+- Rekap kehadiran.
+- Filter periode.
+- Filter kelas.
+- Dashboard manajemen.
+- Laporan administrasi.
+- Tombol ekspor Excel.
+- Tombol ekspor PDF.
+- Preview laporan apabila tersedia.
+- Tampilan file laporan dari data sintetis atau data yang diizinkan.
+
+Jika aplikasi mendukung ekspor Excel dan PDF, periksa file hasil ekspor yang dihasilkan melalui akun pengujian sah.
+
+Simpan hanya hasil ekspor yang tidak mengandung data pribadi tanpa izin.
+
+Jangan menambahkan fitur preview yang tidak tersedia.
+
+Simpan:
+
+```text
+12_REPORTS_AND_EXPORTS/
+```
+
+---
+
+# 21. PHASE 16 — PLAYWRIGHT AUTOMATION
+
+Gunakan Playwright yang sudah tersedia dalam proyek apabila memungkinkan.
+
+Periksa konfigurasi dan test suite yang ada terlebih dahulu.
+
+Jangan memodifikasi test suite existing.
+
+Jika membutuhkan script baru, simpan di:
+
+```text
+docs/tesis/ouput_screenshot/14_AUTOMATION/
+```
+
+Buat script yang dapat dijalankan ulang:
+
+```text
+capture-all-screenshots.ts
+```
+
+atau gunakan Python Playwright apabila lebih sesuai dengan lingkungan aktual.
+
+Automation harus mendukung:
+
+- Route discovery.
+- Authentication per role.
+- Browser context terisolasi.
+- Viewport configuration.
+- Screenshot per route.
+- Screenshot modal.
+- Screenshot state.
+- Screenshot full page.
+- Screenshot viewport.
+- Manifest generation.
+- Error logging.
+- Retry terbatas.
+- Screenshot verification.
+
+Gunakan selector yang stabil:
+
+- getByRole.
+- getByLabel.
+- getByText yang spesifik.
+- Test ID yang sudah tersedia.
+- Locator berdasarkan struktur aktual.
+
+Jangan menambahkan test ID ke source code hanya untuk pekerjaan screenshot.
+
+Sebelum screenshot:
+
+1. Tunggu halaman selesai dimuat.
+2. Tunggu loading indicator hilang.
+3. Tunggu elemen utama terlihat.
+4. Tunggu font selesai dimuat.
+5. Tunggu data utama tersedia.
+6. Pastikan halaman tidak kosong.
+7. Pastikan tidak ada error blocking.
+8. Tutup menu atau dialog yang tidak relevan.
+9. Pertahankan dialog yang memang menjadi target screenshot.
+
+Hindari fixed sleep berlebihan.
+
+Gunakan condition-based waiting.
+
+Jangan menggunakan satu timeout global yang terlalu kecil untuk seluruh halaman.
+
+Jangan menyimpan Playwright storage state yang mengandung token pada direktori screenshot.
+
+Jangan menyimpan password pada script.
+
+Gunakan konfigurasi lingkungan lokal atau mekanisme akun pengujian yang sudah tersedia secara aman.
+
+---
+
+# 22. PHASE 17 — SCREENSHOT QUALITY STANDARD
+
+Gunakan standar kualitas visual berikut.
+
+## Format
+
+- PNG.
+- Lossless.
+- Resolusi tinggi.
+- Warna asli aplikasi.
+- Tidak menggunakan watermark.
+- Tidak menggunakan efek dekoratif.
+- Tidak mengubah tema asli.
+
+## Desktop screenshot
+
+Prioritaskan:
+
+- 1920 × 1080 untuk tampilan utama.
+- 1440 × 900 untuk dokumentasi laptop.
+- Device Scale Factor 2 apabila sesuai kebutuhan ketajaman.
+
+Gunakan format viewport untuk screenshot yang akan ditampilkan pada tesis.
+
+Gunakan fullPage screenshot untuk halaman panjang yang membutuhkan dokumentasi lengkap.
+
+Jangan mengganti semua screenshot dengan gambar fullPage yang sangat panjang dan sulit dibaca.
+
+Ambil keduanya apabila diperlukan:
+
+```text
+dashboard__viewport.png
+dashboard__fullpage.png
+```
+
+## Kebersihan tampilan
+
+Pastikan:
+
+- Tidak terdapat DevTools.
+- Tidak terdapat overlay automation.
+- Tidak terdapat cursor yang mengganggu.
+- Tidak terdapat browser extension popup.
+- Tidak terdapat loading overlay.
+- Tidak terdapat screenshot blank.
+- Tidak terdapat toast yang tidak relevan.
+- Tidak terdapat informasi kredensial.
+- Tidak terdapat data pribadi tanpa izin.
+
+Jangan melakukan editing screenshot untuk menghilangkan error aplikasi.
+
+Apabila anonimisasi diperlukan, lebih utamakan penggunaan dataset sintetis pada lingkungan terisolasi.
+
+Jika terpaksa melakukan redaksi visual untuk privasi, simpan hanya versi yang telah direduksi secara aman dan catat tindakan tersebut pada manifest.
+
+Jangan mencampurkan screenshot yang telah diberi redaksi dengan screenshot asli tanpa label.
+
+---
+
+# 23. PHASE 18 — FILE NAMING CONVENTION
+
+Gunakan format:
+
+```text
+[ROLE]__[MODULE]__[PAGE]__[STATE]__[VIEWPORT].png
+```
+
+Contoh:
+
+```text
+administrator__dashboard__overview__default__desktop.png
+
+administrator__master-data__students-list__default__desktop.png
+
+administrator__master-data__student-create__form__desktop.png
+
+administrator__master-data__student-detail__default__desktop.png
+
+guru__attendance__roster__default__desktop.png
+
+guru__attendance__bulk-form__default__desktop.png
+
+wali-kelas__attendance__recap__filtered__desktop.png
+
+kesiswaan__student-affairs__case-list__default__desktop.png
+
+tata-usaha__administration__request-create__form__desktop.png
+
+pimpinan__administration__approval-detail__default__desktop.png
+
+pimpinan__dashboard__overview__default__mobile.png
+```
+
+Untuk workflow:
+
+```text
+workflow-c__step-01__class-selection.png
+workflow-c__step-02__student-roster.png
+workflow-c__step-03__attendance-entry.png
+workflow-c__step-04__confirmation-dialog.png
+workflow-c__step-05__attendance-recap.png
+```
+
+Gunakan nama file yang mudah dicari dan konsisten.
+
+Jangan menggunakan nama:
+
+```text
+screenshot1.png
+screenshot2.png
+image-final.png
+new-image.png
+```
+
+Jangan memasukkan nama siswa, NISN, atau identitas pribadi ke dalam nama file.
+
+---
+
+# 24. PHASE 19 — SCREENSHOT MANIFEST
+
+Buat `SCREENSHOT_MANIFEST.json` dan `SCREENSHOT_MANIFEST.csv`.
+
+Setiap screenshot wajib memiliki metadata:
+
+```json
+{
+  "screenshot_id": "SCR-001",
+  "filename": "administrator__dashboard__overview__default__desktop.png",
+  "relative_path": "02_ADMINISTRATOR/...",
+  "role": "Administrator",
+  "module": "Dashboard",
+  "page": "Dashboard Administrator",
+  "route": "/actual-route",
+  "route_component": "ActualPageComponent",
+  "state": "default",
+  "viewport_width": 1920,
+  "viewport_height": 1080,
+  "device_scale_factor": 2,
+  "capture_type": "viewport",
+  "data_classification": "synthetic_or_authorized",
+  "capture_status": "CAPTURED",
+  "captured_at": "actual_timestamp",
+  "source_commit": "actual_commit_if_available",
+  "caption_id": "FIG-001",
+  "caption_id_text": "Tampilan Dashboard Administrator",
+  "notes": ""
+}
+```
+
+Tambahkan:
+
+- API dependency.
+- Prasyarat.
+- Redaction status.
+- Error status.
+- File size.
+- Actual image width.
+- Actual image height.
+- Checksum SHA-256 jika memungkinkan.
+
+Jangan mencatat credentials atau secrets.
+
+Gunakan metadata aktual, bukan metadata perkiraan.
+
+---
+
+# 25. PHASE 20 — THESIS SCREENSHOT SELECTION
+
+Dari seluruh screenshot, pilih gambar terbaik yang relevan dengan kebutuhan proposal dan tesis.
+
+Jangan mengurangi jumlah screenshot utama hanya karena screenshot yang digunakan pada tesis lebih sedikit.
+
+Salin pilihan screenshot ke:
+
+```text
+13_THESIS_SELECTED/
+```
+
+Kelompokkan:
+
+```text
+13_THESIS_SELECTED/
+├── 01_AUTENTIKASI/
+├── 02_DASHBOARD/
+├── 03_MASTER_DATA/
+├── 04_PRESENSI/
+├── 05_KESISWAAN/
+├── 06_PERSURATAN/
+├── 07_PELAPORAN/
+└── 08_RESPONSIVE/
+```
+
+Utamakan:
+
+- Tampilan login.
+- Dashboard setiap role.
+- Pengelolaan pengguna.
+- Pengelolaan siswa.
+- Pengelolaan guru.
+- Pengelolaan kelas.
+- Pengelolaan tahun ajaran.
+- Penempatan siswa.
+- Penugasan guru.
+- Pencatatan presensi.
+- Rekapitulasi presensi.
+- Penanganan kasus kesiswaan.
+- Detail kasus yang aman.
+- Pelayanan persuratan.
+- Pengajuan persetujuan.
+- Disposisi Pimpinan.
+- Pelaporan manajemen.
+- Tampilan responsif.
+
+Buat:
+
+```text
+THESIS_SCREENSHOT_CATALOG.md
+```
+
+Untuk setiap gambar:
+
+- Nomor katalog.
+- Nama file.
+- Judul gambar akademik.
+- Deskripsi fungsi.
+- Role pengguna.
+- Modul.
+- Route.
+- Keterangan implementasi.
+- Sumber.
+- Rekomendasi penempatan pada tesis.
+
+Contoh:
+
+```text
+Judul gambar:
+Tampilan Antarmuka Dashboard Administrator
+
+Deskripsi:
+Dashboard Administrator menyajikan informasi pengelolaan data
+referensi sekolah dan aktivitas sistem sesuai kewenangan pengguna.
+
+Sumber:
+Dokumentasi implementasi sistem oleh peneliti.
+
+Rekomendasi penempatan:
+BAB IV — Implementasi Sistem Informasi Enterprise.
+```
+
+Screenshot tidak membuktikan keberhasilan UAT, SUS, efisiensi proses, atau penerimaan pengguna.
+
+Jangan mengklaim hasil evaluasi penelitian dari screenshot saja.
+
+---
+
+# 26. PHASE 21 — CONTACT SHEET DAN VISUAL INDEX
+
+Buat contact sheet untuk memudahkan peninjauan seluruh hasil screenshot.
+
+Kelompokkan berdasarkan:
+
+- Role.
+- Modul.
+- Halaman.
+- Workflow.
+- Viewport.
+
+Buat versi PDF:
+
+```text
+00_INDEX/SCREENSHOT_CONTACT_SHEET.pdf
+```
+
+Setiap thumbnail memiliki:
+
+- Screenshot ID.
+- Nama halaman.
+- Role.
+- Nama file.
+- Viewport.
+
+Gunakan tata letak yang terbaca.
+
+Jika jumlah screenshot terlalu banyak, buat beberapa halaman PDF berdasarkan kategori.
+
+Jangan memperkecil seluruh screenshot menjadi satu halaman yang tidak terbaca.
+
+Buat juga Markdown index dengan tautan relatif menuju file screenshot.
+
+---
+
+# 27. PHASE 22 — COVERAGE AUDIT
+
+Buat coverage matrix:
+
+| Route | Halaman | Administrator | Guru | Wali Kelas | Kesiswaan | Tata Usaha | Pimpinan | Desktop | Laptop | Tablet | Mobile | Status |
+
+Gunakan status:
+
+```text
+CAPTURED
+NOT_APPLICABLE
+ACCESS_DENIED_EXPECTED
+NOT_CAPTURED
+BLOCKED
+FAILED
+NOT_IMPLEMENTED
+REQUIRES_TEST_DATA
+REQUIRES_AUTHORIZED_DATA
+```
+
+Pisahkan route yang hanya tersedia untuk role tertentu dari route yang gagal diakses.
+
+Hitung coverage:
+
+Route Coverage =
+Jumlah route eligible yang berhasil diambil /
+Jumlah route eligible yang ditemukan × 100%.
+
+Role-Route Coverage =
+Jumlah kombinasi role dan route yang berhasil diambil /
+Jumlah kombinasi role dan route yang sah × 100%.
+
+Jangan memasukkan kombinasi role-route yang tidak diizinkan ke dalam denominator coverage.
+
+Hitung juga:
+
+- Dialog coverage.
+- Workflow coverage.
+- Responsive coverage.
+- Screenshot quality pass rate.
+
+Jangan menyatakan 100% coverage sebelum memeriksa seluruh manifest.
+
+---
+
+# 28. PHASE 23 — FINAL QUALITY ASSURANCE
+
+Periksa seluruh screenshot.
+
+Verifikasi:
+
+- File dapat dibuka.
+- Resolusi aktual.
+- Format PNG.
+- Screenshot tidak kosong.
+- Screenshot tidak duplikat secara tidak sengaja.
+- Screenshot sesuai role.
+- Screenshot sesuai route.
+- Screenshot sesuai nama file.
+- Screenshot sesuai viewport.
+- Screenshot tidak memiliki loading state yang tidak diinginkan.
+- Screenshot tidak mengandung credentials.
+- Screenshot tidak mengandung data pribadi yang tidak diizinkan.
+- Screenshot tidak mengandung dokumen privat yang tidak diperlukan.
+- Screenshot memperlihatkan aplikasi aktual.
+- Manifest sesuai isi direktori.
+- Contact sheet sesuai manifest.
+- Seluruh halaman utama terdokumentasi.
+
+Gunakan hashing atau metode deteksi duplikasi apabila tersedia.
+
+Bedakan duplikasi tidak disengaja dengan screenshot halaman sama untuk role atau viewport berbeda.
+
+Jika screenshot gagal, lakukan retry terbatas berdasarkan kondisi runtime.
+
+Jangan menyembunyikan screenshot yang gagal.
+
+---
+
+# 29. PHASE 24 — REPOSITORY AND DATA INTEGRITY
+
+Bandingkan kondisi sebelum dan sesudah pekerjaan.
+
+Periksa:
+
+- Git status.
+- Source code backend.
+- Source code frontend.
+- Kontrak API.
+- Migration.
+- Database utama.
+- Dataset utama.
+- Private media.
+- Konfigurasi aplikasi.
+
+Pastikan tidak terdapat perubahan akibat pekerjaan screenshot di luar direktori yang diizinkan.
+
+Jika terdapat perubahan otomatis seperti log atau cache runtime, laporkan secara terpisah.
+
+Jangan melakukan git reset, git checkout, atau penghapusan perubahan pengguna untuk membuat working tree terlihat bersih.
+
+Bersihkan hanya file sementara yang dibuat oleh pekerjaan ini dan sudah tidak diperlukan.
+
+---
+
+# 30. FINAL DELIVERABLES
+
+Pastikan seluruh hasil tersedia pada:
+
+```text
+D:\Kuliah\joki\radit\PROJEK istri bg givo\docs\tesis\ouput_screenshot
+```
+
+Deliverable:
+
+1. Screenshot seluruh halaman publik.
+2. Screenshot seluruh halaman Administrator.
+3. Screenshot seluruh halaman Guru.
+4. Screenshot seluruh halaman Wali Kelas.
+5. Screenshot seluruh halaman Kesiswaan.
+6. Screenshot seluruh halaman Tata Usaha.
+7. Screenshot seluruh halaman Pimpinan.
+8. Screenshot komponen antarmuka.
+9. Screenshot dialog dan formulir.
+10. Screenshot workflow end-to-end.
+11. Screenshot responsive.
+12. Screenshot error dan empty states.
+13. Screenshot laporan.
+14. Screenshot terpilih untuk tesis.
+15. Screenshot index.
+16. Screenshot manifest JSON.
+17. Screenshot manifest CSV.
+18. Coverage matrix.
+19. Contact sheet PDF.
+20. Script automation yang dapat dijalankan ulang.
+21. Laporan audit akhir.
+
+---
+
+# 31. FINAL REPORT FORMAT
+
+Akhiri pekerjaan dengan laporan:
+
+```text
+COMPREHENSIVE SYSTEM SCREENSHOT CAPTURE — FINAL REPORT
+
+PROJECT:
+Sistem Informasi Enterprise Administrasi SMA Negeri 1 Bunut
+
+WORKSPACE:
+D:\Kuliah\joki\radit\PROJEK istri bg givo
+
+OUTPUT DIRECTORY:
+D:\Kuliah\joki\radit\PROJEK istri bg givo\docs\tesis\ouput_screenshot
+
+1. EXECUTIVE SUMMARY
+
+2. RUNTIME STATUS
+   - Backend:
+   - Frontend:
+   - Database:
+   - Redis:
+   - Browser:
+
+3. ACTUAL ROUTE DISCOVERY
+   - Total routes:
+   - Public routes:
+   - Protected routes:
+   - Dynamic routes:
+   - Functional pages:
+
+4. ROLE COVERAGE
+   - Administrator:
+   - Guru:
+   - Wali Kelas:
+   - Kesiswaan:
+   - Tata Usaha:
+   - Pimpinan:
+
+5. SCREENSHOT INVENTORY
+   - Desktop:
+   - Laptop:
+   - Tablet:
+   - Mobile:
+   - Forms:
+   - Dialogs:
+   - Shared components:
+   - Workflows:
+   - Error states:
+   - Reports:
+
+6. TOTAL SCREENSHOTS
+
+7. ROUTE COVERAGE
+
+8. ROLE-ROUTE COVERAGE
+
+9. RESPONSIVE COVERAGE
+
+10. SCREENSHOT QUALITY AUDIT
+
+11. THESIS SELECTED SCREENSHOTS
+
+12. FAILED OR BLOCKED CAPTURES
+
+13. DATA PRIVACY VERIFICATION
+
+14. REPOSITORY INTEGRITY VERIFICATION
+
+15. GENERATED OUTPUT FILES
+
+16. FINAL VERDICT
+```
+
+Gunakan verdict:
+
+```text
+SCREENSHOT_DOCUMENTATION_COMPLETE
+
+SCREENSHOT_DOCUMENTATION_COMPLETE_WITH_FINDINGS
+
+SCREENSHOT_DOCUMENTATION_PARTIALLY_COMPLETE
+
+SCREENSHOT_DOCUMENTATION_BLOCKED
+```
+
+Verdict harus sesuai hasil aktual.
+
+---
+
+# 32. EXECUTION DIRECTIVE
+
+Mulai pekerjaan sekarang.
+
+Lakukan seluruh proses secara otomatis dalam satu rangkaian pekerjaan.
+
+Anda diizinkan:
+
+- Membaca file project yang relevan.
+- Menggunakan CodeGraph MCP.
+- Membaca Trail-Code.
+- Menjalankan aplikasi menggunakan mekanisme startup resmi.
+- Menggunakan Playwright.
+- Menggunakan browser Chromium.
+- Login menggunakan akun pengujian yang telah tersedia dan sah.
+- Melakukan navigasi pada halaman yang sesuai role.
+- Mengambil screenshot.
+- Membuat file dokumentasi.
+- Membuat script automation pada direktori output.
+- Membuat contact sheet.
+- Melakukan audit visual.
+
+Lanjutkan seluruh aktivitas yang berada dalam scope tanpa meminta persetujuan pada setiap halaman atau phase.
+
+Jika terdapat blocker terkait izin akses, credentials yang belum tersedia, atau tindakan yang dapat mengubah data utama:
+
+1. Jangan melewati pembatasan keamanan.
+2. Jangan melakukan mutasi tanpa izin.
+3. Catat blocker.
+4. Lanjutkan screenshot lain yang dapat dilakukan.
+5. Laporkan halaman yang belum berhasil didokumentasikan.
+
+Prioritaskan:
+
+1. Seluruh halaman aktual.
+2. Seluruh role aktual.
+3. Kelengkapan screenshot.
+4. Ketepatan implementasi.
+5. Kualitas visual.
+6. Privasi data.
+7. Keterlacakan screenshot.
+8. Kebutuhan dokumentasi tesis.
+
+Jangan berhenti hanya setelah inventarisasi route.
+
+Jangan berhenti setelah menulis script Playwright.
+
+Wajib menjalankan pengambilan screenshot dan menghasilkan file PNG aktual pada direktori output yang ditentukan.
+
+EXECUTE ALL PHASES NOW.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-16T02:06:23+07:00.
+</ADDITIONAL_METADATA>
