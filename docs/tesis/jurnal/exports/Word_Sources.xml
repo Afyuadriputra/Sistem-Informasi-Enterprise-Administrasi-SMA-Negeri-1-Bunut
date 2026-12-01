@@ -1,0 +1,981 @@
+<?xml version='1.0' encoding='utf-8'?>
+<b:Sources xmlns:b="http://schemas.openxmlformats.org/officeDocument/2006/bibliography" SelectedStyle="\APASixthEditionOfficeOnline.xsl" StyleName="APA" Version="6">
+  <b:Source>
+    <b:Tag>Forrester2019R001</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Forrester</b:Last>
+            <b:First>Vivienne V.</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>School management information systems: Challenges to educational decision-making in the big data era</b:Title>
+    <b:Year>2019</b:Year>
+    <b:JournalName>Academic Journal</b:JournalName>
+    <b:DOI>10.5121/ijite.2019.8101</b:DOI>
+    <b:URL>http://arxiv.org/abs/1904.08932v1</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Prawira2023R002</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Prawira</b:Last>
+            <b:First>Dimas Yudha</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Kurniawan</b:Last>
+            <b:First>Rido Dwi</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Indrajit</b:Last>
+            <b:First>Richardus Eko</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Dazki</b:Last>
+            <b:First>Erick</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Enterprise Architecture Design Using TOGAF ADM: The Case of KotaKita</b:Title>
+    <b:Year>2023</b:Year>
+    <b:JournalName>Jurnal Teknologi Sistem Informasi dan Aplikasi</b:JournalName>
+    <b:Volume>6</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>81-87</b:Pages>
+    <b:DOI>10.32493/jtsi.v6i2.29416</b:DOI>
+    <b:URL>https://doi.org/10.32493/jtsi.v6i2.29416</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Kurniawan2019R003</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Kurniawan</b:Last>
+            <b:First>Ady Purna</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Quality of Integrated Information System Blueprint based on Enterprise Architecture Scorecard</b:Title>
+    <b:Year>2019</b:Year>
+    <b:JournalName>International Journal of Engineering and Technology</b:JournalName>
+    <b:Volume>8</b:Volume>
+    <b:Issue>1.9</b:Issue>
+    <b:Pages>28-32</b:Pages>
+    <b:DOI>10.14419/ijet.v8i1.9.26361</b:DOI>
+    <b:URL>https://doi.org/10.14419/ijet.v8i1.9.26361</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Rahmanto2023R004</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Rahmanto</b:Last>
+            <b:First>Reza Jakaria</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Design Of Strategic Information System Blueprint With Enterprise Architecture Planning Method</b:Title>
+    <b:Year>2023</b:Year>
+    <b:JournalName>Interdiciplinary Journal and Hummanity (INJURITY)</b:JournalName>
+    <b:Volume>2</b:Volume>
+    <b:Issue>6</b:Issue>
+    <b:Pages>519-528</b:Pages>
+    <b:DOI>10.58631/injurity.v2i6.88</b:DOI>
+    <b:URL>https://doi.org/10.58631/injurity.v2i6.88</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Peffers2020R005</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Peffers</b:Last>
+            <b:First>Ken</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Tuunanen</b:Last>
+            <b:First>Tuure</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Gengler</b:Last>
+            <b:First>Charles E</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Rossi</b:Last>
+            <b:First>Matti</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Hui</b:Last>
+            <b:First>Wendy</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Virtanen</b:Last>
+            <b:First>Ville</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Bragge</b:Last>
+            <b:First>Johanna</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Design Science Research Process: A Model for Producing and Presenting Information Systems Research</b:Title>
+    <b:Year>2020</b:Year>
+    <b:JournalName>Academic Journal</b:JournalName>
+    <b:URL>http://arxiv.org/abs/2006.02763v1</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Pastor2024R006</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Pastor</b:Last>
+            <b:First>Oscar</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Segooa</b:Last>
+            <b:First>Mmatshuene Anna</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Panach</b:Last>
+            <b:First>Jose Ignacio</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Teaching Design Science as a Method for Effective Research Development</b:Title>
+    <b:Year>2024</b:Year>
+    <b:JournalName>Academic Journal</b:JournalName>
+    <b:URL>http://arxiv.org/abs/2407.09844v1</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Putri2023R007</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Putri</b:Last>
+            <b:First>Adelia Rizma Reyhana</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Indriyanti</b:Last>
+            <b:First>Aries Dwi</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Evaluasi Usability User Interface dan User Experience pada Aplikasi M.Tix dengan Metode Usability Testing (UT) dan System Usability Scale (SUS)</b:Title>
+    <b:Year>2023</b:Year>
+    <b:JournalName>Journal of Emerging Information System and Business Intelligence (JEISBI)</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>21-32</b:Pages>
+    <b:DOI>10.26740/jeisbi.v4i2.51791</b:DOI>
+    <b:URL>https://doi.org/10.26740/jeisbi.v4i2.51791</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Hasan2026R008</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Hasan</b:Last>
+            <b:First>Vanes</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Ramdhani</b:Last>
+            <b:First>Ocha Fitri</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Aini</b:Last>
+            <b:First>Intan Nurul</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Dwijayanti</b:Last>
+            <b:First>Dea Nanda</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Perancangan Arsitektur Enterprise untuk Sistem Layanan Penyewaan Kendaraan pada CV Fortuna Cakrawala Berbasis TOGAF ADM</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>Journal of Informatics and Computing</b:JournalName>
+    <b:Volume>5</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>1-10</b:Pages>
+    <b:DOI>10.31884/random.v5i1.612</b:DOI>
+    <b:URL>https://doi.org/10.31884/random.v5i1.612</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Firdaus2024R009</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Firdaus</b:Last>
+            <b:First>Mohamad</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Perancangan Enterprise Arsitektur Menggunakan TOGAF ADM Di Bea Cukai Tanjung Pandan pada Aplikasi SIMPORA</b:Title>
+    <b:Year>2024</b:Year>
+    <b:JournalName>Jurnal Informatika</b:JournalName>
+    <b:Volume>3</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>6-12</b:Pages>
+    <b:DOI>10.57094/ji.v3i1.1440</b:DOI>
+    <b:URL>https://doi.org/10.57094/ji.v3i1.1440</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Manurung2024R010</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Manurung</b:Last>
+            <b:First>Okta Elviana</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Oktapia</b:Last>
+            <b:First>Dina</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Darmansah</b:Last>
+            <b:First>T.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Sibarani</b:Last>
+            <b:First>Lola Amalia</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Pramudya</b:Last>
+            <b:First>Aji</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Pemanfaatan Teknologi Informasi dalam Manajemen Persuratan di UPT Sekolah Dasar Negeri 064037</b:Title>
+    <b:Year>2024</b:Year>
+    <b:JournalName>Bridge : Jurnal publikasi Sistem Informasi dan Telekomunikasi</b:JournalName>
+    <b:Volume>2</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>151-155</b:Pages>
+    <b:DOI>10.62951/bridge.v2i2.71</b:DOI>
+    <b:URL>https://doi.org/10.62951/bridge.v2i2.71</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Novita2019R011</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Novita</b:Last>
+            <b:First>Rice</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Hardi</b:Last>
+            <b:First>Fachrozi Ramadhan</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>SISTEM INFORMASI PRESENSI KARYAWAN</b:Title>
+    <b:Year>2019</b:Year>
+    <b:JournalName>Jurnal Ilmiah Rekayasa dan Manajemen Sistem Informasi</b:JournalName>
+    <b:Volume>5</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>230</b:Pages>
+    <b:DOI>10.24014/rmsi.v5i2.8241</b:DOI>
+    <b:URL>https://doi.org/10.24014/rmsi.v5i2.8241</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Kurniawati2021R012</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Kurniawati</b:Last>
+            <b:First>Kurniawati</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Pengembangan Sistem Informasi Manajemen Persuratan di Badan Informasi Geospasial</b:Title>
+    <b:Year>2021</b:Year>
+    <b:JournalName>Jurnal Inovatif : Inovasi Teknologi Informasi dan Informatika</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>113</b:Pages>
+    <b:DOI>10.32832/inova-tif.v4i2.6305</b:DOI>
+    <b:URL>https://doi.org/10.32832/inova-tif.v4i2.6305</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Irwansyah2021R013</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Irwansyah</b:Last>
+            <b:First>Irwansyah</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Pengembangan Sistem Informasi Manajemen Persuratan di Badan Informasi Geospasial</b:Title>
+    <b:Year>2021</b:Year>
+    <b:JournalName>Jurnal Inovatif : Inovasi Teknologi Informasi dan Informatika</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>85</b:Pages>
+    <b:DOI>10.32832/inova-tif.v4i2.5813</b:DOI>
+    <b:URL>https://doi.org/10.32832/inova-tif.v4i2.5813</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Hanum2024R014</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Hanum</b:Last>
+            <b:First>Rahma</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Perencanaan Arsitektur Enterprise Menggunakan TOGAF Architecture Development Method</b:Title>
+    <b:Year>2024</b:Year>
+    <b:JournalName>MALCOM: Indonesian Journal of Machine Learning and Computer Science</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>4</b:Issue>
+    <b:Pages>1440-1447</b:Pages>
+    <b:DOI>10.57152/malcom.v4i4.1571</b:DOI>
+    <b:URL>https://doi.org/10.57152/malcom.v4i4.1571</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Umam2023R015</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Umam</b:Last>
+            <b:First>Salim Nurul</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Sumantri</b:Last>
+            <b:First>Raden Bagus Bambang</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Setiawan</b:Last>
+            <b:First>Retno Agus</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Usability Testing Pada PUSADBOT Menggunakan Black-Box  dan System Usability Scale (SUS)</b:Title>
+    <b:Year>2023</b:Year>
+    <b:JournalName>Prosiding Seminar Nasional Penelitian dan Pengabdian Kepada Masyarakat</b:JournalName>
+    <b:Volume>1</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>156-162</b:Pages>
+    <b:DOI>10.24002/senapas.v1i1.7375</b:DOI>
+    <b:URL>https://doi.org/10.24002/senapas.v1i1.7375</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Sari2026R016</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Sari</b:Last>
+            <b:First>Dwi Retno</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Wathani</b:Last>
+            <b:First>Muhammad Rais</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Evaluating Functional Suitability and Usability of Academic Portal Modules Using Black-Box Testing and System Usability Scale</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>International Journal of Educational and Life Sciences</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>11</b:Issue>
+    <b:Pages>1899-1914</b:Pages>
+    <b:DOI>10.59890/ijels.v4i11.109</b:DOI>
+    <b:URL>https://doi.org/10.59890/ijels.v4i11.109</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Mahendra2022R017</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Mahendra</b:Last>
+            <b:First>Gede Surya</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Asmarajaya</b:Last>
+            <b:First>I Kadek Andy</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Evaluation Using Black Box Testing and System Usability Scale in the Kidung Sekar Madya Application</b:Title>
+    <b:Year>2022</b:Year>
+    <b:JournalName>Sinkron</b:JournalName>
+    <b:Volume>7</b:Volume>
+    <b:Issue>4</b:Issue>
+    <b:Pages>2292-2302</b:Pages>
+    <b:DOI>10.33395/sinkron.v7i4.11755</b:DOI>
+    <b:URL>https://doi.org/10.33395/sinkron.v7i4.11755</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Handiwidjojo2026R018</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Handiwidjojo</b:Last>
+            <b:First>Wimmie</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Krisnawati</b:Last>
+            <b:First>Lucia Dwi</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Evaluasi Sistem Informasi Keuangan Perguruan Tinggi Berbasis Desktop Menggunakan Black-Box Testing dan User Acceptance Testing (UAT)</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>Prima Abdika: Jurnal Pengabdian Masyarakat</b:JournalName>
+    <b:Volume>6</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>125-131</b:Pages>
+    <b:DOI>10.37478/abdika.v6i2.8024</b:DOI>
+    <b:URL>https://doi.org/10.37478/abdika.v6i2.8024</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Romadhan2026R019</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Romadhan</b:Last>
+            <b:First>Hidayatur</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Mansur</b:Last>
+            <b:First>Mansur</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Web-based Educational Payment Information System using Role-based Access Control Security</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>SISTEMASI</b:JournalName>
+    <b:Volume>15</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>624</b:Pages>
+    <b:DOI>10.32520/stmsi.v15i2.5920</b:DOI>
+    <b:URL>https://doi.org/10.32520/stmsi.v15i2.5920</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Najafizadeh2021R020</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Najafizadeh</b:Last>
+            <b:First>Abbas</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Saadati</b:Last>
+            <b:First>Maryam</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Jamei</b:Last>
+            <b:First>S. Mahdi</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Ostadzadeh</b:Last>
+            <b:First>S. Shervin</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>An Enterprise Architecture Framework for E-learning</b:Title>
+    <b:Year>2021</b:Year>
+    <b:JournalName>Academic Journal</b:JournalName>
+    <b:URL>http://arxiv.org/abs/2105.07857v1</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Syaddam2023R021</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Syaddam</b:Last>
+            <b:First>Syaddam</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Enterprise Architecture pada Perancangan Sistem Informasi Akademik Menggunakan TOGAF ADM 9.2</b:Title>
+    <b:Year>2023</b:Year>
+    <b:JournalName>Jurnal Ilmu Komputer dan Teknologi</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>8-14</b:Pages>
+    <b:DOI>10.35960/ikomti.v4i2.1257</b:DOI>
+    <b:URL>https://doi.org/10.35960/ikomti.v4i2.1257</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Sastradipraja2021R022</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Sastradipraja</b:Last>
+            <b:First>Cecep Kurnia</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>PERANCANGAN ENTERPRISE ARCHITECTURE SISTEM INFORMASI MENGGUNAKAN TOGAF-ADM UNTUK SEKOLAH MENENGAH KEJURUAN</b:Title>
+    <b:Year>2021</b:Year>
+    <b:JournalName>Infotronik : Jurnal Teknologi Informasi dan Elektronika</b:JournalName>
+    <b:Volume>6</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>61</b:Pages>
+    <b:DOI>10.32897/infotronik.2021.6.2.720</b:DOI>
+    <b:URL>https://doi.org/10.32897/infotronik.2021.6.2.720</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Ziedan2026R023</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Ziedan</b:Last>
+            <b:First>Alifio Muhammad</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Hardiyantari</b:Last>
+            <b:First>Oktavia</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Rancang Bangun Presensi Siswa Berbasis RFID Menggunakan ESP32 dan Web Lokal</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>JUSIFOR : Jurnal Sistem Informasi dan Informatika</b:JournalName>
+    <b:Volume>5</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>227-234</b:Pages>
+    <b:DOI>10.70609/jusifor.v5i1.9187</b:DOI>
+    <b:URL>https://doi.org/10.70609/jusifor.v5i1.9187</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Saputra2026R024</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Saputra</b:Last>
+            <b:First>Hasar Umam</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Setiawan</b:Last>
+            <b:First>R. Rhoedy</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Irawan</b:Last>
+            <b:First>Yudie</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Pengembangan Sistem Informasi Pengelolaan Laboratorium Komputer Program Studi Sistem Informasi Berbasis Web Menggunakan Metode Waterfall dengan Pengujian Black Box Testing</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>Jurnal Ilmiah Ilmu dan Teknologi Rekayasa</b:JournalName>
+    <b:Volume>9</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>42-55</b:Pages>
+    <b:DOI>10.31962/jiitr.v9i2.49</b:DOI>
+    <b:URL>https://doi.org/10.31962/jiitr.v9i2.49</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Sintiyawati2026R025</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Sintiyawati</b:Last>
+            <b:First>Madona</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Aryono</b:Last>
+            <b:First>Gagah Dwiki Putra</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Arief</b:Last>
+            <b:First>Rahadian</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>PERANCANGAN SISTEM PRESENSI SISWA SMAN 1 KRAGILAN BERBASIS WEB DYNAMIC QR CODE DAN GEOLOCATION</b:Title>
+    <b:Year>2026</b:Year>
+    <b:JournalName>JUSIM (Jurnal Sistem Informasi Musirawas)</b:JournalName>
+    <b:Volume>11</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>97-108</b:Pages>
+    <b:DOI>10.32767/jusim.v11i1.3077</b:DOI>
+    <b:URL>https://doi.org/10.32767/jusim.v11i1.3077</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Peffers2007DSRM</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Peffers</b:Last>
+            <b:First>Ken</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Tuunanen</b:Last>
+            <b:First>Tuure</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Rothenberger</b:Last>
+            <b:First>Marcus A.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Chatterjee</b:Last>
+            <b:First>Samir</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>A Design Science Research Methodology for Information Systems Research</b:Title>
+    <b:Year>2007</b:Year>
+    <b:JournalName>Journal of Management Information Systems</b:JournalName>
+    <b:Volume>24</b:Volume>
+    <b:Issue>3</b:Issue>
+    <b:Pages>45-77</b:Pages>
+    <b:DOI>10.2753/MIS0742-1222240302</b:DOI>
+    <b:URL>https://doi.org/10.2753/MIS0742-1222240302</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Hevner2004DSR</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Hevner</b:Last>
+            <b:First>Alan R.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>March</b:Last>
+            <b:First>Salvatore T.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Park</b:Last>
+            <b:First>Jinsoo</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Ram</b:Last>
+            <b:First>Sudha</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Design Science in Information Systems Research</b:Title>
+    <b:Year>2004</b:Year>
+    <b:JournalName>MIS Quarterly</b:JournalName>
+    <b:Volume>28</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>75-105</b:Pages>
+    <b:DOI>10.2307/25148625</b:DOI>
+    <b:URL>https://doi.org/10.2307/25148625</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Bangor2008SUS</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Bangor</b:Last>
+            <b:First>Aaron</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Kortum</b:Last>
+            <b:First>Philip T.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Miller</b:Last>
+            <b:First>James T.</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>An Empirical Evaluation of the System Usability Scale</b:Title>
+    <b:Year>2008</b:Year>
+    <b:JournalName>International Journal of Human-Computer Interaction</b:JournalName>
+    <b:Volume>24</b:Volume>
+    <b:Issue>6</b:Issue>
+    <b:Pages>574-594</b:Pages>
+    <b:DOI>10.1080/10447310802205776</b:DOI>
+    <b:URL>https://doi.org/10.1080/10447310802205776</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Davis1989TAM</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Davis</b:Last>
+            <b:First>Fred D.</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology</b:Title>
+    <b:Year>1989</b:Year>
+    <b:JournalName>MIS Quarterly</b:JournalName>
+    <b:Volume>13</b:Volume>
+    <b:Issue>3</b:Issue>
+    <b:Pages>319-340</b:Pages>
+    <b:DOI>10.2307/249008</b:DOI>
+    <b:URL>https://doi.org/10.2307/249008</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Aiken1985Validity</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Aiken</b:Last>
+            <b:First>Lewis R.</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Three Coefficients for Analyzing the Reliability and Validity of Ratings</b:Title>
+    <b:Year>1985</b:Year>
+    <b:JournalName>Educational and Psychological Measurement</b:JournalName>
+    <b:Volume>45</b:Volume>
+    <b:Issue>1</b:Issue>
+    <b:Pages>131-142</b:Pages>
+    <b:DOI>10.1177/0013164485451012</b:DOI>
+    <b:URL>https://doi.org/10.1177/0013164485451012</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Ferraiolo2001RBAC</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Ferraiolo</b:Last>
+            <b:First>David F.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Sandhu</b:Last>
+            <b:First>Ravi</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Gavrila</b:Last>
+            <b:First>Serban</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Kuhn</b:Last>
+            <b:First>D. Richard</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Chandramouli</b:Last>
+            <b:First>Ramaswamy</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Proposed NIST standard for role-based access control</b:Title>
+    <b:Year>2001</b:Year>
+    <b:JournalName>ACM Transactions on Information and System Security</b:JournalName>
+    <b:Volume>4</b:Volume>
+    <b:Issue>3</b:Issue>
+    <b:Pages>224-274</b:Pages>
+    <b:DOI>10.1145/501978.501980</b:DOI>
+    <b:URL>https://doi.org/10.1145/501978.501980</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Sandhu1996RBAC</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Sandhu</b:Last>
+            <b:First>R. S.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Coyne</b:Last>
+            <b:First>E. J.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Feinstein</b:Last>
+            <b:First>H. L.</b:First>
+          </b:Person>
+          <b:Person>
+            <b:Last>Youman</b:Last>
+            <b:First>C. E.</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Role-based access control models</b:Title>
+    <b:Year>1996</b:Year>
+    <b:JournalName>Computer</b:JournalName>
+    <b:Volume>29</b:Volume>
+    <b:Issue>2</b:Issue>
+    <b:Pages>38-47</b:Pages>
+    <b:DOI>10.1109/2.485845</b:DOI>
+    <b:URL>https://doi.org/10.1109/2.485845</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Faulkner2003UsabilitySample</b:Tag>
+    <b:SourceType>JournalArticle</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Faulkner</b:Last>
+            <b:First>Laura</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>Beyond the five-user assumption: Benefits of increased sample sizes in usability testing</b:Title>
+    <b:Year>2003</b:Year>
+    <b:JournalName>Behavior Research Methods, Instruments, &amp; Computers</b:JournalName>
+    <b:Volume>35</b:Volume>
+    <b:Issue>3</b:Issue>
+    <b:Pages>379-383</b:Pages>
+    <b:DOI>10.3758/BF03195510</b:DOI>
+    <b:URL>https://doi.org/10.3758/BF03195510</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>TheOpenGroup2018TOGAF</b:Tag>
+    <b:SourceType>Book</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:Corporate>The Open Group</b:Corporate>
+      </b:Author>
+    </b:Author>
+    <b:Title>The TOGAF Standard, Version 9.2</b:Title>
+    <b:Year>2018</b:Year>
+    <b:Publisher>The Open Group</b:Publisher>
+    <b:URL>https://pubs.opengroup.org/architecture/togaf9-doc/arch/</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>OMG2014BPMN</b:Tag>
+    <b:SourceType>Report</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:Corporate>Object Management Group</b:Corporate>
+      </b:Author>
+    </b:Author>
+    <b:Title>Business Process Model and Notation (BPMN) Version 2.0.2</b:Title>
+    <b:Year>2014</b:Year>
+    <b:Publisher>Object Management Group</b:Publisher>
+    <b:URL>https://www.omg.org/spec/BPMN/2.0.2/</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>Brooke1996SUS</b:Tag>
+    <b:SourceType>BookSection</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:NameList>
+          <b:Person>
+            <b:Last>Brooke</b:Last>
+            <b:First>John</b:First>
+          </b:Person>
+        </b:NameList>
+      </b:Author>
+    </b:Author>
+    <b:Title>SUS: A 'quick and dirty' usability scale</b:Title>
+    <b:Year>1996</b:Year>
+    <b:Publisher>Usability Evaluation in Industry (Taylor &amp; Francis)</b:Publisher>
+    <b:Pages>189-194</b:Pages>
+    <b:URL>https://www.taylorfrancis.com/</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>UUSisdiknas2003</b:Tag>
+    <b:SourceType>DocumentFromInternetSite</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:Corporate>Pemerintah Republik Indonesia</b:Corporate>
+      </b:Author>
+    </b:Author>
+    <b:Title>Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional</b:Title>
+    <b:Year>2003</b:Year>
+    <b:Publisher>Sekretariat Negara RI</b:Publisher>
+    <b:URL>https://peraturan.bpk.go.id/</b:URL>
+  </b:Source>
+  <b:Source>
+    <b:Tag>PP57SNP2021</b:Tag>
+    <b:SourceType>DocumentFromInternetSite</b:SourceType>
+    <b:Author>
+      <b:Author>
+        <b:Corporate>Pemerintah Republik Indonesia</b:Corporate>
+      </b:Author>
+    </b:Author>
+    <b:Title>Peraturan Pemerintah Republik Indonesia Nomor 57 Tahun 2021 tentang Standar Nasional Pendidikan</b:Title>
+    <b:Year>2021</b:Year>
+    <b:Publisher>Sekretariat Negara RI</b:Publisher>
+    <b:URL>https://peraturan.bpk.go.id/</b:URL>
+  </b:Source>
+</b:Sources>
