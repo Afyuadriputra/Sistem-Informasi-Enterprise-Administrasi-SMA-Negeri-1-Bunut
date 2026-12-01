@@ -1,0 +1,9 @@
+erDiagram
+  users ||--o{ user_roles : has
+  roles ||--o{ user_roles : assigned
+  academic_years ||--o{ school_classes : contains
+  school_classes ||--o{ enrollments : has
+  students ||--o{ enrollments : enrolled
+  students ||--o{ attendances : recorded
+  students ||--o{ student_cases : involved
+  service_requests ||--o{ documents : attaches
