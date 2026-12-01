@@ -1,0 +1,6 @@
+flowchart LR
+  A[TU Terima Permohonan DIAJUKAN] --> U[Upload Lampiran ke PRIVATE_MEDIA_ROOT]
+  U --> D[Ajukan ke Pimpinan MENUNGGU_PERSETUJUAN]
+  D --> K{Keputusan Pimpinan}
+  K -->|DISETUJUI| S[TU Terbitkan & SELESAI]
+  K -->|DITOLAK| T[DITOLAK dengan Catatan]
