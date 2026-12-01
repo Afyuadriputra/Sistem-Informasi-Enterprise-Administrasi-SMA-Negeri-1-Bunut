@@ -1,0 +1,5 @@
+sequenceDiagram
+  TU->>API: POST /administration/requests
+  TU->>API: POST /requests/{id}/submit
+  Kepsek->>API: POST /requests/{id}/transition (DISETUJUI, expected_version)
+  API-->>TU: HTTP 200 / 409 Conflict
