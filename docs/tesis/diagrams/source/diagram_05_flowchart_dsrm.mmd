@@ -1,0 +1,9 @@
+flowchart TD
+  S([Mulai]) --> P1[Identifikasi Masalah & Studi Pendahuluan]
+  P1 --> P2[Definisi Tujuan Solusi]
+  P2 --> P3[Perancangan EA TOGAF & Penyempurnaan Prototype]
+  P3 --> P4[Demonstrasi End-to-End]
+  P4 --> P5{Evaluasi Layak?}
+  P5 -->|Perbaikan| P3
+  P5 -->|Ya| P6[Analisis & Pelaporan Tesis]
+  P6 --> E([Selesai])
