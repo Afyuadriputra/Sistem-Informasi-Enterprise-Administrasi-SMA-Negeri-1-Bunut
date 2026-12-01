@@ -1,0 +1,4 @@
+flowchart LR
+  React[React + Zustand Memory Token] -->|Bearer JWT| Ninja[Django Ninja Middleware]
+  Ninja --> Redis[Redis 7 Blacklist & Rate Limit Fail-Closed]
+  Ninja --> ORM[Django ORM + Object-Level Auth]
